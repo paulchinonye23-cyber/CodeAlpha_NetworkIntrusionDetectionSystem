@@ -1,0 +1,25 @@
+12/29/2026-17:37:36.976657  [**] [1:1000005:1] LOCAL Possible SSH brute force [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.99:44809 -> 10.0.2.2:22
+12/29/2026-17:41:06.786421  [**] [1:1000003:1] LOCAL Path traversal attempt in URI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:59026 -> 104.20.23.154:80
+12/29/2026-22:32:54.322775  [**] [1:1000001:1] LOCAL ICMP echo request (ping) detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.3:8 -> 1.1.1.1:0
+12/29/2026-22:32:55.336365  [**] [1:1000001:1] LOCAL ICMP echo request (ping) detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.3:8 -> 1.1.1.1:0
+12/29/2026-22:32:56.361182  [**] [1:1000001:1] LOCAL ICMP echo request (ping) detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.3:8 -> 1.1.1.1:0
+12/29/2026-22:33:30.358764  [**] [1:1000002:1] LOCAL Possible TCP SYN port scan [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:50079 -> 10.0.2.2:47
+12/29/2026-22:34:20.532949  [**] [1:1000003:1] LOCAL Path traversal attempt in URI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:42686 -> 104.20.23.154:80
+12/29/2026-22:34:36.567001  [**] [1:1000004:1] LOCAL SQL injection pattern in URI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:55526 -> 172.66.147.243:80
+12/29/2026-22:36:03.798413  [**] [1:1000001:1] LOCAL ICMP echo request (ping) detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.3:8 -> 1.1.1.1:0
+12/29/2026-22:36:04.810887  [**] [1:1000001:1] LOCAL ICMP echo request (ping) detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.3:8 -> 1.1.1.1:0
+12/29/2026-22:36:05.830666  [**] [1:1000001:1] LOCAL ICMP echo request (ping) detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.3:8 -> 1.1.1.1:0
+12/29/2026-22:36:26.562010  [**] [1:1000002:1] LOCAL Possible TCP SYN port scan [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:62200 -> 10.0.2.2:15
+12/29/2026-22:36:28.454912  [**] [1:1000005:1] LOCAL Possible SSH brute force [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:57764 -> 10.0.2.2:22
+12/29/2026-22:37:33.636078  [**] [1:1000003:1] LOCAL Path traversal attempt in URI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:58382 -> 172.66.147.243:80
+12/29/2026-22:37:34.667514  [**] [1:1000004:1] LOCAL SQL injection pattern in URI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:40114 -> 172.66.147.243:80
+12/29/2026-22:38:59.128614  [**] [1:1000001:1] LOCAL ICMP echo request (ping) detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.3:8 -> 1.1.1.1:0
+12/29/2026-22:39:00.138507  [**] [1:1000001:1] LOCAL ICMP echo request (ping) detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.3:8 -> 1.1.1.1:0
+12/29/2026-22:39:01.142314  [**] [1:1000001:1] LOCAL ICMP echo request (ping) detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.3:8 -> 1.1.1.1:0
+12/29/2026-22:39:02.835987  [**] [1:1000002:1] LOCAL Possible TCP SYN port scan [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:51417 -> 10.0.2.2:4
+12/29/2026-22:39:04.030671  [**] [1:1000005:1] LOCAL Possible SSH brute force [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:41154 -> 10.0.2.2:22
+12/29/2026-22:40:06.947469  [**] [1:1000003:1] LOCAL Path traversal attempt in URI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:45870 -> 172.66.147.243:80
+12/29/2026-22:40:11.002245  [**] [1:1000004:1] LOCAL SQL injection pattern in URI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:45874 -> 172.66.147.243:80
+12/29/2026-22:47:16.571463  [**] [1:1000005:1] LOCAL Possible SSH brute force [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.99:41197 -> 10.0.2.2:22
+12/29/2026-22:49:45.435859  [**] [1:1000003:1] LOCAL Path traversal attempt in URI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:46376 -> 172.66.147.243:80
+12/29/2026-22:50:41.551151  [**] [1:1000003:1] LOCAL Path traversal attempt in URI [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.3:47144 -> 172.66.147.243:80
